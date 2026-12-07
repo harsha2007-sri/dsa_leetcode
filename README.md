@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 88 | 88 |
-| Medium | 48 | 48 |
+| Medium | 49 | 49 |
 | Hard | 3 | 3 |
-| **Total** | **139** | **139** |
+| **Total** | **140** | **140** |
 
-139 problem(s), 139 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-11-21).
+140 problem(s), 140 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-07).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 133 |
+| Python | 134 |
 | Python3 | 6 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -120,7 +120,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (48)</summary>
+<details><summary><b>Medium</b> (49)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -146,6 +146,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 164 | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Python | [folder](Medium/0164-maximum-gap/) |
 | 166 | [Fraction to Recurring Decimal](https://leetcode.com/problems/fraction-to-recurring-decimal/) | Python | [folder](Medium/0166-fraction-to-recurring-decimal/) |
 | 179 | [Largest Number](https://leetcode.com/problems/largest-number/) | Python | [folder](Medium/0179-largest-number/) |
+| 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python | [folder](Medium/0189-rotate-array/) |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Python | [folder](Medium/0198-house-robber/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python3 | [folder](Medium/0209-minimum-size-subarray-sum/) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python | [folder](Medium/0215-kth-largest-element-in-an-array/) |
