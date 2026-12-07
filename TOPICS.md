@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (65)
+## Array (66)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #27 [Remove Element](Easy/0027-remove-element/) - Easy
@@ -23,6 +23,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #162 [Find Peak Element](Medium/0162-find-peak-element/) - Medium
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
 - #179 [Largest Number](Medium/0179-largest-number/) - Medium
+- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
 - #198 [House Robber](Medium/0198-house-robber/) - Medium
 - #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
 - #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
@@ -70,7 +71,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 
-## Math (40)
+## Math (41)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #9 [Palindrome Number](Easy/0009-palindrome-number/) - Easy
@@ -82,6 +83,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
 - #150 [Evaluate Reverse Polish Notation](Medium/0150-evaluate-reverse-polish-notation/) - Medium
 - #166 [Fraction to Recurring Decimal](Medium/0166-fraction-to-recurring-decimal/) - Medium
+- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
 - #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
 - #231 [Power of Two](Easy/0231-power-of-two/) - Easy
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
@@ -226,7 +228,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1544 [Make The String Great](Easy/1544-make-the-string-great/) - Easy
 - #1614 [Maximum Nesting Depth of the Parentheses](Easy/1614-maximum-nesting-depth-of-the-parentheses/) - Easy
 
-## Two Pointers (15)
+## Two Pointers (16)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #27 [Remove Element](Easy/0027-remove-element/) - Easy
@@ -236,6 +238,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #125 [Valid Palindrome](Easy/0125-valid-palindrome/) - Easy
 - #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
 - #283 [Move Zeroes](Easy/0283-move-zeroes/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 - #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
