@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 88 | 88 |
-| Medium | 49 | 49 |
+| Medium | 50 | 50 |
 | Hard | 3 | 3 |
-| **Total** | **140** | **140** |
+| **Total** | **141** | **141** |
 
-140 problem(s), 140 solution file(s) in this repository.
+141 problem(s), 141 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-08).
 
 ## Languages
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-0
 | Language | Files |
 |----------|------:|
 | Python | 134 |
-| Python3 | 6 |
+| Python3 | 7 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -120,7 +120,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (49)</summary>
+<details><summary><b>Medium</b> (50)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -157,6 +157,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python | [folder](Medium/0707-design-linked-list/) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Python | [folder](Medium/0739-daily-temperatures/) |
 | 877 | [Stone Game](https://leetcode.com/problems/stone-game/) | Python | [folder](Medium/0877-stone-game/) |
+| 881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Python3 | [folder](Medium/0881-boats-to-save-people/) |
 | 921 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | Python | [folder](Medium/0921-minimum-add-to-make-parentheses-valid/) |
 | 946 | [Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | Python | [folder](Medium/0946-validate-stack-sequences/) |
 | 1081 | [Smallest Subsequence of Distinct Characters](https://leetcode.com/problems/smallest-subsequence-of-distinct-characters/) | Python | [folder](Medium/1081-smallest-subsequence-of-distinct-characters/) |
