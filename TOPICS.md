@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (66)
+## Array (67)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #27 [Remove Element](Easy/0027-remove-element/) - Easy
@@ -41,6 +41,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
 - #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
 - #877 [Stone Game](Medium/0877-stone-game/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #896 [Monotonic Array](Easy/0896-monotonic-array/) - Easy
 - #905 [Sort Array By Parity](Easy/0905-sort-array-by-parity/) - Easy
 - #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
@@ -182,7 +183,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3718 [Smallest Missing Multiple of K](Easy/3718-smallest-missing-multiple-of-k/) - Easy
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 
-## Sorting (21)
+## Sorting (22)
 
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
@@ -195,6 +196,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #268 [Missing Number](Easy/0268-missing-number/) - Easy
 - #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
 - #628 [Maximum Product of Three Numbers](Easy/0628-maximum-product-of-three-numbers/) - Easy
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #905 [Sort Array By Parity](Easy/0905-sort-array-by-parity/) - Easy
 - #1051 [Height Checker](Easy/1051-height-checker/) - Easy
 - #1464 [Maximum Product of Two Elements in an Array](Easy/1464-maximum-product-of-two-elements-in-an-array/) - Easy
@@ -228,7 +230,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1544 [Make The String Great](Easy/1544-make-the-string-great/) - Easy
 - #1614 [Maximum Nesting Depth of the Parentheses](Easy/1614-maximum-nesting-depth-of-the-parentheses/) - Easy
 
-## Two Pointers (16)
+## Two Pointers (17)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #27 [Remove Element](Easy/0027-remove-element/) - Easy
@@ -243,6 +245,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 - #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
 - #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #905 [Sort Array By Parity](Easy/0905-sort-array-by-parity/) - Easy
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
@@ -355,6 +358,17 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
 - #257 [Binary Tree Paths](Easy/0257-binary-tree-paths/) - Easy
 
+## Greedy (8)
+
+- #179 [Largest Number](Medium/0179-largest-number/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+- #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
+- #1081 [Smallest Subsequence of Distinct Characters](Medium/1081-smallest-subsequence-of-distinct-characters/) - Medium
+- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
+- #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
+- #3014 [Minimum Number of Pushes to Type Word I](Easy/3014-minimum-number-of-pushes-to-type-word-i/) - Easy
+- #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
+
 ## Linked List (8)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
@@ -365,16 +379,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #707 [Design Linked List](Medium/0707-design-linked-list/) - Medium
 - #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
-
-## Greedy (7)
-
-- #179 [Largest Number](Medium/0179-largest-number/) - Medium
-- #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
-- #1081 [Smallest Subsequence of Distinct Characters](Medium/1081-smallest-subsequence-of-distinct-characters/) - Medium
-- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
-- #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
-- #3014 [Minimum Number of Pushes to Type Word I](Easy/3014-minimum-number-of-pushes-to-type-word-i/) - Easy
-- #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
 
 ## Game Theory (6)
 
@@ -587,6 +591,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Radix Sort (1)
 
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
+
+## Timsort (1)
+
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 
 ## Union-Find (1)
 
