@@ -6,26 +6,26 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 88 | 88 |
+| Easy | 89 | 89 |
 | Medium | 50 | 50 |
 | Hard | 3 | 3 |
-| **Total** | **141** | **141** |
+| **Total** | **142** | **142** |
 
-141 problem(s), 141 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-08).
+142 problem(s), 142 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-09).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
 | Python | 134 |
-| Python3 | 7 |
+| Python3 | 8 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (88)</summary>
+<details><summary><b>Easy</b> (89)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -75,6 +75,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Python | [folder](Easy/0700-search-in-a-binary-search-tree/) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Python3 | [folder](Easy/0704-binary-search/) |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Python | [folder](Easy/0796-rotate-string/) |
+| 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Python3 | [folder](Easy/0844-backspace-string-compare/) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Python | [folder](Easy/0867-transpose-matrix/) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python | [folder](Easy/0876-middle-of-the-linked-list/) |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Python | [folder](Easy/0896-monotonic-array/) |
