@@ -116,7 +116,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3754 [Concatenate Non-Zero Digits and Multiply by Sum I](Easy/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) - Easy
 - #3756 [Concatenate Non-Zero Digits and Multiply by Sum II](Medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) - Medium
 
-## String (40)
+## String (41)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -138,6 +138,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #412 [Fizz Buzz](Easy/0412-fizz-buzz/) - Easy
 - #415 [Add Strings](Easy/0415-add-strings/) - Easy
 - #504 [Base 7](Easy/0504-base-7/) - Easy
+- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #796 [Rotate String](Easy/0796-rotate-string/) - Easy
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
@@ -232,7 +233,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1544 [Make The String Great](Easy/1544-make-the-string-great/) - Easy
 - #1614 [Maximum Nesting Depth of the Parentheses](Easy/1614-maximum-nesting-depth-of-the-parentheses/) - Easy
 
-## Two Pointers (18)
+## Two Pointers (19)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #27 [Remove Element](Easy/0027-remove-element/) - Easy
@@ -246,6 +247,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #283 [Move Zeroes](Easy/0283-move-zeroes/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 - #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
+- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
@@ -328,6 +330,18 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 
+## Greedy (9)
+
+- #179 [Largest Number](Medium/0179-largest-number/) - Medium
+- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+- #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
+- #1081 [Smallest Subsequence of Distinct Characters](Medium/1081-smallest-subsequence-of-distinct-characters/) - Medium
+- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
+- #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
+- #3014 [Minimum Number of Pushes to Type Word I](Easy/3014-minimum-number-of-pushes-to-type-word-i/) - Easy
+- #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
+
 ## Recursion (9)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
@@ -361,17 +375,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
 - #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
 - #257 [Binary Tree Paths](Easy/0257-binary-tree-paths/) - Easy
-
-## Greedy (8)
-
-- #179 [Largest Number](Medium/0179-largest-number/) - Medium
-- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
-- #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
-- #1081 [Smallest Subsequence of Distinct Characters](Medium/1081-smallest-subsequence-of-distinct-characters/) - Medium
-- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
-- #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
-- #3014 [Minimum Number of Pushes to Type Word I](Easy/3014-minimum-number-of-pushes-to-type-word-i/) - Easy
-- #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
 
 ## Linked List (8)
 
