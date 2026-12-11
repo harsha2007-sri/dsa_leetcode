@@ -1,27 +1,29 @@
-class Solution(object):
+class Solution:
     def calculate(self, s):
-        """
-        :type s: str
-        :rtype: int
-        """
         stack=[]
-        result, num, sign=0,0,1
-        for char in s:
-            if char.isdigit():
-                num=num*10+int(char)
-            elif char in['+','-']:
-                result+= sign*num
+        num=0
+        result=0
+        sign=1
+        for i in s:  #1+1
+            # construct the number 
+            if i.isdigit():
+                num=num*10+int(i)  #num=1
+            elif i=='+':
+                result+=sign*num;  #r=1
                 num=0
-                sign =1 if char =='+' else -1
-            elif char=='(':
+                sign=1
+            elif i=='-':
+                result+=sign*num
+                num=0
+                sign=-1
+            elif i=='(':
                 stack.append(result)
                 stack.append(sign)
-                result, sign = 0,1
-            elif char == ')':
-                result+= sign*num
+                result=0
+                sign=1
+            elif i==')':
+                result+=sign*num
                 num=0
                 result*=stack.pop()
-                result+= stack.pop()
+                result+=stack.pop()
         return result+sign*num
-
-         
