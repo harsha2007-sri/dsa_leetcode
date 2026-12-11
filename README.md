@@ -18,8 +18,8 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python | 132 |
-| Python3 | 12 |
+| Python | 131 |
+| Python3 | 13 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -184,7 +184,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
-| 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Python | [folder](Hard/0224-basic-calculator/) |
+| 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Python3 | [folder](Hard/0224-basic-calculator/) |
 | 1406 | [Stone Game III](https://leetcode.com/problems/stone-game-iii/) | Python | [folder](Hard/1406-stone-game-iii/) |
 | 3312 | [Sorted GCD Pair Queries](https://leetcode.com/problems/sorted-gcd-pair-queries/) | Python | [folder](Hard/3312-sorted-gcd-pair-queries/) |
 
