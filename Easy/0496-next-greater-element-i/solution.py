@@ -1,21 +1,13 @@
-class Solution(object):
-    def nextGreaterElement(self, nums1, nums2):
-        """
-        :type nums1: List[int]
-        :type nums2: List[int]
-        :rtype: List[int]
-        key=ele,value=next greater element
-        """
-        stack=[]
+class Solution:
+    def nextGreaterElement(self, nums1: list[int], nums2: list[int]) -> list[int]:
+        stack = []
         for i in nums1:
-            pos=nums2.index(i)
-            while nums2 and pos < len(nums2):
-                if nums2[pos]>i:
-                    m=nums2[pos]
-                    stack.append(m)
+            found = False
+            for j in range(nums2.index(i)+1, len(nums2)):
+                if nums2[j] > i:
+                    stack.append(nums2[j])
+                    found = True
                     break
-                else:
-                    pos+=1
-            else:
+            if not found:
                 stack.append(-1)
-        return stack
+        return stack   
