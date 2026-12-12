@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 90 | 90 |
-| Medium | 51 | 51 |
+| Medium | 52 | 52 |
 | Hard | 3 | 3 |
-| **Total** | **144** | **144** |
+| **Total** | **145** | **145** |
 
-144 problem(s), 144 solution file(s) in this repository.
+145 problem(s), 145 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-12).
 
 ## Languages
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 130 |
-| Python3 | 14 |
+| Python3 | 15 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -122,7 +122,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (51)</summary>
+<details><summary><b>Medium</b> (52)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -153,6 +153,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python3 | [folder](Medium/0209-minimum-size-subarray-sum/) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python3 | [folder](Medium/0215-kth-largest-element-in-an-array/) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python | [folder](Medium/0287-find-the-duplicate-number/) |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Python3 | [folder](Medium/0347-top-k-frequent-elements/) |
 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Python | [folder](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Python3 | [folder](Medium/0424-longest-repeating-character-replacement/) |
 | 486 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner/) | Python | [folder](Medium/0486-predict-the-winner/) |
