@@ -12,14 +12,14 @@
 | **Total** | **144** | **144** |
 
 144 problem(s), 144 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-11).
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-12).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 131 |
-| Python3 | 13 |
+| Python | 130 |
+| Python3 | 14 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -151,7 +151,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python | [folder](Medium/0189-rotate-array/) |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Python | [folder](Medium/0198-house-robber/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python3 | [folder](Medium/0209-minimum-size-subarray-sum/) |
-| 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python | [folder](Medium/0215-kth-largest-element-in-an-array/) |
+| 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python3 | [folder](Medium/0215-kth-largest-element-in-an-array/) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python | [folder](Medium/0287-find-the-duplicate-number/) |
 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Python | [folder](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Python3 | [folder](Medium/0424-longest-repeating-character-replacement/) |
