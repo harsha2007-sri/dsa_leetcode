@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 91 | 91 |
+| Easy | 92 | 92 |
 | Medium | 52 | 52 |
 | Hard | 3 | 3 |
-| **Total** | **146** | **146** |
+| **Total** | **147** | **147** |
 
-146 problem(s), 146 solution file(s) in this repository.
+147 problem(s), 147 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-12).
 
 ## Languages
@@ -19,13 +19,13 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 130 |
-| Python3 | 16 |
+| Python3 | 17 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (91)</summary>
+<details><summary><b>Easy</b> (92)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -96,6 +96,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1544 | [Make The String Great](https://leetcode.com/problems/make-the-string-great/) | Python | [folder](Easy/1544-make-the-string-great/) |
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | Python | [folder](Easy/1614-maximum-nesting-depth-of-the-parentheses/) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Python | [folder](Easy/1791-find-center-of-star-graph/) |
+| 1869 | [Longer Contiguous Segments of Ones than Zeros](https://leetcode.com/problems/longer-contiguous-segments-of-ones-than-zeros/) | Python3 | [folder](Easy/1869-longer-contiguous-segments-of-ones-than-zeros/) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python | [folder](Easy/1929-concatenation-of-array/) |
 | 1935 | [Maximum Number of Words You Can Type](https://leetcode.com/problems/maximum-number-of-words-you-can-type/) | Python | [folder](Easy/1935-maximum-number-of-words-you-can-type/) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Python | [folder](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) |
