@@ -19,8 +19,8 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python | 130 |
-| Python3 | 18 |
+| Python | 129 |
+| Python3 | 19 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -46,7 +46,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Python | [folder](Easy/0100-same-tree/) |
 | 101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Python | [folder](Easy/0101-symmetric-tree/) |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Python | [folder](Easy/0104-maximum-depth-of-binary-tree/) |
-| 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Python | [folder](Easy/0110-balanced-binary-tree/) |
+| 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Python3 | [folder](Easy/0110-balanced-binary-tree/) |
 | 111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | Python3 | [folder](Easy/0111-minimum-depth-of-binary-tree/) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Python | [folder](Easy/0121-best-time-to-buy-and-sell-stock/) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Python | [folder](Easy/0125-valid-palindrome/) |
