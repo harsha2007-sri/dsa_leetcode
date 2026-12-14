@@ -19,8 +19,8 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python | 129 |
-| Python3 | 21 |
+| Python | 128 |
+| Python3 | 22 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -175,7 +175,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1441 | [Build an Array With Stack Operations](https://leetcode.com/problems/build-an-array-with-stack-operations/) | Python | [folder](Medium/1441-build-an-array-with-stack-operations/) |
 | 1846 | [Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/) | Python | [folder](Medium/1846-maximum-element-after-decreasing-and-rearranging/) |
 | 2029 | [Stone Game IX](https://leetcode.com/problems/stone-game-ix/) | Python | [folder](Medium/2029-stone-game-ix/) |
-| 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Python | [folder](Medium/2095-delete-the-middle-node-of-a-linked-list/) |
+| 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Python3 | [folder](Medium/2095-delete-the-middle-node-of-a-linked-list/) |
 | 3016 | [Minimum Number of Pushes to Type Word II](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | Python | [folder](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) |
 | 3211 | [Generate Binary Strings Without Adjacent Zeros](https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/) | Python3 | [folder](Medium/3211-generate-binary-strings-without-adjacent-zeros/) |
 | 3499 | [Maximize Active Section with Trade I](https://leetcode.com/problems/maximize-active-section-with-trade-i/) | Python | [folder](Medium/3499-maximize-active-section-with-trade-i/) |
