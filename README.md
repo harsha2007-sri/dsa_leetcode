@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 94 | 95 |
-| Medium | 54 | 54 |
+| Medium | 55 | 55 |
 | Hard | 3 | 3 |
-| **Total** | **151** | **152** |
+| **Total** | **152** | **153** |
 
-151 problem(s), 151 solution file(s) in this repository.
+152 problem(s), 152 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -20,7 +20,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 128 |
-| Python3 | 23 |
+| Python3 | 24 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -127,7 +127,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (54)</summary>
+<details><summary><b>Medium</b> (55)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -163,6 +163,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Python | [folder](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Python3 | [folder](Medium/0424-longest-repeating-character-replacement/) |
 | 486 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner/) | Python | [folder](Medium/0486-predict-the-winner/) |
+| 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Python3 | [folder](Medium/0647-palindromic-substrings/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python | [folder](Medium/0707-design-linked-list/) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Python | [folder](Medium/0739-daily-temperatures/) |
