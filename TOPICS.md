@@ -74,7 +74,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 
-## String (44)
+## String (45)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -97,6 +97,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #415 [Add Strings](Easy/0415-add-strings/) - Easy
 - #424 [Longest Repeating Character Replacement](Medium/0424-longest-repeating-character-replacement/) - Medium
 - #504 [Base 7](Easy/0504-base-7/) - Easy
+- #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
 - #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #796 [Rotate String](Easy/0796-rotate-string/) - Easy
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
@@ -218,6 +219,30 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3536 [Maximum Product of Two Digits](Easy/3536-maximum-product-of-two-digits/) - Easy
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 
+## Two Pointers (21)
+
+- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
+- #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
+- #27 [Remove Element](Easy/0027-remove-element/) - Easy
+- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
+- #88 [Merge Sorted Array](Easy/0088-merge-sorted-array/) - Easy
+- #125 [Valid Palindrome](Easy/0125-valid-palindrome/) - Easy
+- #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
+- #283 [Move Zeroes](Easy/0283-move-zeroes/) - Easy
+- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
+- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
+- #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
+- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+- #905 [Sort Array By Parity](Easy/0905-sort-array-by-parity/) - Easy
+- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
+- #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
+
 ## Stack (20)
 
 - #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
@@ -240,29 +265,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
 - #1544 [Make The String Great](Easy/1544-make-the-string-great/) - Easy
 - #1614 [Maximum Nesting Depth of the Parentheses](Easy/1614-maximum-nesting-depth-of-the-parentheses/) - Easy
-
-## Two Pointers (20)
-
-- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
-- #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
-- #27 [Remove Element](Easy/0027-remove-element/) - Easy
-- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
-- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
-- #88 [Merge Sorted Array](Easy/0088-merge-sorted-array/) - Easy
-- #125 [Valid Palindrome](Easy/0125-valid-palindrome/) - Easy
-- #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
-- #283 [Move Zeroes](Easy/0283-move-zeroes/) - Easy
-- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
-- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
-- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
-- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
-- #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
-- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
-- #905 [Sort Array By Parity](Easy/0905-sort-array-by-parity/) - Easy
-- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
-- #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 
 ## Binary Search (13)
 
@@ -296,6 +298,22 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 
+## Dynamic Programming (13)
+
+- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
+- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
+- #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
+- #72 [Edit Distance](Medium/0072-edit-distance/) - Medium
+- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
+- #198 [House Robber](Medium/0198-house-robber/) - Medium
+- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
+- #486 [Predict the Winner](Medium/0486-predict-the-winner/) - Medium
+- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
+- #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
+- #877 [Stone Game](Medium/0877-stone-game/) - Medium
+- #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
+- #1406 [Stone Game III](Hard/1406-stone-game-iii/) - Hard
+
 ## Simulation (13)
 
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
@@ -327,21 +345,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
-
-## Dynamic Programming (12)
-
-- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
-- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
-- #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
-- #72 [Edit Distance](Medium/0072-edit-distance/) - Medium
-- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
-- #198 [House Robber](Medium/0198-house-robber/) - Medium
-- #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
-- #486 [Predict the Winner](Medium/0486-predict-the-winner/) - Medium
-- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
-- #877 [Stone Game](Medium/0877-stone-game/) - Medium
-- #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
-- #1406 [Stone Game III](Hard/1406-stone-game-iii/) - Hard
 
 ## Depth-First Search (10)
 
