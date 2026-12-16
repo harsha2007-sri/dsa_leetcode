@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 98 | 99 |
-| Medium | 55 | 55 |
+| Medium | 56 | 56 |
 | Hard | 3 | 3 |
-| **Total** | **156** | **157** |
+| **Total** | **157** | **158** |
 
-156 problem(s), 156 solution file(s) in this repository.
+157 problem(s), 157 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -20,7 +20,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 127 |
-| Python3 | 29 |
+| Python3 | 30 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -131,7 +131,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (55)</summary>
+<details><summary><b>Medium</b> (56)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -151,6 +151,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Python | [folder](Medium/0057-insert-interval/) |
 | 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Python | [folder](Medium/0072-edit-distance/) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python | [folder](Medium/0075-sort-colors/) |
+| 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Python3 | [folder](Medium/0098-validate-binary-search-tree/) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Python | [folder](Medium/0102-binary-tree-level-order-traversal/) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Python | [folder](Medium/0143-reorder-list/) |
 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Python3 | [folder](Medium/0150-evaluate-reverse-polish-notation/) |
