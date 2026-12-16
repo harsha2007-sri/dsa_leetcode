@@ -6,13 +6,13 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 94 | 95 |
+| Easy | 95 | 96 |
 | Medium | 55 | 55 |
 | Hard | 3 | 3 |
-| **Total** | **152** | **153** |
+| **Total** | **153** | **154** |
 
-152 problem(s), 152 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
+153 problem(s), 153 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
@@ -20,13 +20,13 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 128 |
-| Python3 | 24 |
+| Python3 | 25 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (94)</summary>
+<details><summary><b>Easy</b> (95)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -84,6 +84,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python | [folder](Easy/0876-middle-of-the-linked-list/) |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Python | [folder](Easy/0896-monotonic-array/) |
 | 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Python | [folder](Easy/0905-sort-array-by-parity/) |
+| 938 | [Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/) | Python3 | [folder](Easy/0938-range-sum-of-bst/) |
 | 965 | [Univalued Binary Tree](https://leetcode.com/problems/univalued-binary-tree/) | Python3 | [folder](Easy/0965-univalued-binary-tree/) |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | Python | [folder](Easy/1021-remove-outermost-parentheses/) |
 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | Python | [folder](Easy/1025-divisor-game/) |
