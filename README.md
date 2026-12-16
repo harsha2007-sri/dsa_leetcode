@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 96 | 97 |
+| Easy | 97 | 98 |
 | Medium | 55 | 55 |
 | Hard | 3 | 3 |
-| **Total** | **154** | **155** |
+| **Total** | **155** | **156** |
 
-154 problem(s), 154 solution file(s) in this repository.
+155 problem(s), 155 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -20,13 +20,13 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 128 |
-| Python3 | 26 |
+| Python3 | 27 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (96)</summary>
+<details><summary><b>Easy</b> (97)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -65,6 +65,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | Python | [folder](Easy/0292-nim-game/) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Python | [folder](Easy/0326-power-of-three/) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Python | [folder](Easy/0392-is-subsequence/) |
+| 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | Python3 | [folder](Easy/0404-sum-of-left-leaves/) |
 | 405 | [Convert a Number to Hexadecimal](https://leetcode.com/problems/convert-a-number-to-hexadecimal/) | Python | [folder](Easy/0405-convert-a-number-to-hexadecimal/) |
 | 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Python | [folder](Easy/0412-fizz-buzz/) |
 | 415 | [Add Strings](https://leetcode.com/problems/add-strings/) | Python | [folder](Easy/0415-add-strings/) |
