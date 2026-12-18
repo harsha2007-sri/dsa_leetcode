@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (69)
+## Array (70)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #27 [Remove Element](Easy/0027-remove-element/) - Easy
@@ -63,6 +63,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
+- #2923 [Find Champion I](Easy/2923-find-champion-i/) - Easy
 - #2996 [Smallest Missing Integer Greater Than Sequential Prefix Sum](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) - Easy
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 - #3312 [Sorted GCD Pair Queries](Hard/3312-sorted-gcd-pair-queries/) - Hard
@@ -445,6 +446,15 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1406 [Stone Game III](Hard/1406-stone-game-iii/) - Hard
 - #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
 
+## Matrix (6)
+
+- #36 [Valid Sudoku](Medium/0036-valid-sudoku/) - Medium
+- #48 [Rotate Image](Medium/0048-rotate-image/) - Medium
+- #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
+- #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
+- #1260 [Shift 2D Grid](Easy/1260-shift-2d-grid/) - Easy
+- #2923 [Find Champion I](Easy/2923-find-champion-i/) - Easy
+
 ## Sliding Window (6)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -461,14 +471,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
 - #1046 [Last Stone Weight](Easy/1046-last-stone-weight/) - Easy
 - #1464 [Maximum Product of Two Elements in an Array](Easy/1464-maximum-product-of-two-elements-in-an-array/) - Easy
-
-## Matrix (5)
-
-- #36 [Valid Sudoku](Medium/0036-valid-sudoku/) - Medium
-- #48 [Rotate Image](Medium/0048-rotate-image/) - Medium
-- #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
-- #867 [Transpose Matrix](Easy/0867-transpose-matrix/) - Easy
-- #1260 [Shift 2D Grid](Easy/1260-shift-2d-grid/) - Easy
 
 ## Minimax (5)
 
