@@ -308,7 +308,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 
-## Depth-First Search (15)
+## Depth-First Search (16)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
 - #98 [Validate Binary Search Tree](Medium/0098-validate-binary-search-tree/) - Medium
@@ -325,6 +325,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
 - #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Binary Search (13)
 
@@ -374,6 +375,19 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 
+## Breadth-First Search (10)
+
+- #100 [Same Tree](Easy/0100-same-tree/) - Easy
+- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
+- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
+- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
+- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
+- #112 [Path Sum](Easy/0112-path-sum/) - Easy
+- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
+- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
+- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
 ## Bit Manipulation (9)
 
 - #136 [Single Number](Easy/0136-single-number/) - Easy
@@ -385,18 +399,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 - #3513 [Number of Unique XOR Triplets I](Medium/3513-number-of-unique-xor-triplets-i/) - Medium
 - #3702 [Longest Subsequence With Non-Zero Bitwise XOR](Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/) - Medium
-
-## Breadth-First Search (9)
-
-- #100 [Same Tree](Easy/0100-same-tree/) - Easy
-- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
-- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
-- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
-- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
-- #112 [Path Sum](Easy/0112-path-sum/) - Easy
-- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
-- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
-- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 
 ## Greedy (9)
 
@@ -537,6 +539,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
 - #3499 [Maximize Active Section with Trade I](Medium/3499-maximize-active-section-with-trade-i/) - Medium
 
+## Graph Theory (3)
+
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+- #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
+
 ## Backtracking (2)
 
 - #257 [Binary Tree Paths](Easy/0257-binary-tree-paths/) - Easy
@@ -572,11 +580,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 
-## Graph Theory (2)
-
-- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
-- #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
-
 ## Greatest Common Divisor (2)
 
 - #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy
@@ -611,6 +614,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
 - #796 [Rotate String](Easy/0796-rotate-string/) - Easy
+
+## Union-Find (2)
+
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+- #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
 
 ## Boyer–Moore String-Search Algorithm (1)
 
@@ -651,10 +659,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Timsort (1)
 
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
-
-## Union-Find (1)
-
-- #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
 
 ## Z Algorithm (1)
 
