@@ -469,6 +469,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
 - #3090 [Maximum Length Substring With Two Occurrences](Easy/3090-maximum-length-substring-with-two-occurrences/) - Easy
 
+## Graph Theory (5)
+
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
+- #1557 [Minimum Number of Vertices to Reach All Nodes](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) - Medium
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+- #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
+
 ## Heap (Priority Queue) (5)
 
 - #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
@@ -505,13 +513,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
 - #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
 - #3312 [Sorted GCD Pair Queries](Hard/3312-sorted-gcd-pair-queries/) - Hard
-
-## Graph Theory (4)
-
-- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
-- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
-- #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
 
 ## Monotonic Stack (4)
 
@@ -639,6 +640,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Design (1)
 
 - #707 [Design Linked List](Medium/0707-design-linked-list/) - Medium
+
+## Directed Acyclic Graph (1)
+
+- #1557 [Minimum Number of Vertices to Reach All Nodes](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) - Medium
 
 ## Knuth–Morris–Pratt Algorithm (1)
 
