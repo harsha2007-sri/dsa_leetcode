@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 102 | 103 |
-| Medium | 56 | 56 |
+| Medium | 57 | 57 |
 | Hard | 3 | 3 |
-| **Total** | **161** | **162** |
+| **Total** | **162** | **163** |
 
-161 problem(s), 161 solution file(s) in this repository.
+162 problem(s), 162 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -20,7 +20,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 126 |
-| Python3 | 35 |
+| Python3 | 36 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -135,7 +135,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (56)</summary>
+<details><summary><b>Medium</b> (57)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -184,6 +184,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1291 | [Sequential Digits](https://leetcode.com/problems/sequential-digits/) | Python | [folder](Medium/1291-sequential-digits/) |
 | 1358 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) | Python | [folder](Medium/1358-number-of-substrings-containing-all-three-characters/) |
 | 1441 | [Build an Array With Stack Operations](https://leetcode.com/problems/build-an-array-with-stack-operations/) | Python | [folder](Medium/1441-build-an-array-with-stack-operations/) |
+| 1557 | [Minimum Number of Vertices to Reach All Nodes](https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/) | Python3 | [folder](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) |
 | 1846 | [Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/) | Python | [folder](Medium/1846-maximum-element-after-decreasing-and-rearranging/) |
 | 2029 | [Stone Game IX](https://leetcode.com/problems/stone-game-ix/) | Python | [folder](Medium/2029-stone-game-ix/) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Python3 | [folder](Medium/2095-delete-the-middle-node-of-a-linked-list/) |
