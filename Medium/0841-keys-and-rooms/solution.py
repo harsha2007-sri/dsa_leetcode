@@ -1,22 +1,16 @@
 class Solution:
     def canVisitAllRooms(self, rooms: list[list[int]]) -> bool:
-        def bfs(start,graph):
-            q=[]
-            v=[]
-            q.append(start)
-            v.append(start)
-            while q:
-                data=q.pop(0)
-                for i in graph[data]:
-                    if i not in v:
-                        v.append(i)
-                        q.append(i)
-            return True if len(v)==len(rooms) else False
-        graph={}
-        for i in range(len(rooms)):
-            graph[i]=rooms[i]
-        print(graph)
-        return True if bfs(0,graph)==True else False
-         
-        
-    
+        q = [0]
+        visited = {0}
+        l=[]
+        while q:
+            room = q.pop(0)
+            l.append(room)
+            for key in rooms[room]:
+                if key not in visited:
+                    visited.add(key)
+                    q.append(key)
+        if len(l)==len(rooms):
+            return True
+        else:
+            return False
