@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 100 | 101 |
+| Easy | 101 | 102 |
 | Medium | 56 | 56 |
 | Hard | 3 | 3 |
-| **Total** | **159** | **160** |
+| **Total** | **160** | **161** |
 
-159 problem(s), 159 solution file(s) in this repository.
+160 problem(s), 160 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -20,13 +20,13 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 126 |
-| Python3 | 33 |
+| Python3 | 34 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (100)</summary>
+<details><summary><b>Easy</b> (101)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -89,6 +89,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Python | [folder](Easy/0905-sort-array-by-parity/) |
 | 938 | [Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/) | Python3 | [folder](Easy/0938-range-sum-of-bst/) |
 | 965 | [Univalued Binary Tree](https://leetcode.com/problems/univalued-binary-tree/) | Python3 | [folder](Easy/0965-univalued-binary-tree/) |
+| 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | Python3 | [folder](Easy/0997-find-the-town-judge/) |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | Python | [folder](Easy/1021-remove-outermost-parentheses/) |
 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | Python | [folder](Easy/1025-divisor-game/) |
 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Python | [folder](Easy/1046-last-stone-weight/) |
