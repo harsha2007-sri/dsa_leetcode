@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 99 | 100 |
+| Easy | 100 | 101 |
 | Medium | 56 | 56 |
 | Hard | 3 | 3 |
-| **Total** | **158** | **159** |
+| **Total** | **159** | **160** |
 
-158 problem(s), 158 solution file(s) in this repository.
+159 problem(s), 159 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -20,13 +20,13 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 126 |
-| Python3 | 32 |
+| Python3 | 33 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (99)</summary>
+<details><summary><b>Easy</b> (100)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -114,6 +114,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Python | [folder](Easy/2235-add-two-integers/) |
 | 2278 | [Percentage of Letter in String](https://leetcode.com/problems/percentage-of-letter-in-string/) | Python | [folder](Easy/2278-percentage-of-letter-in-string/) |
 | 2729 | [Check if The Number is Fascinating](https://leetcode.com/problems/check-if-the-number-is-fascinating/) | Python | [folder](Easy/2729-check-if-the-number-is-fascinating/) |
+| 2923 | [Find Champion I](https://leetcode.com/problems/find-champion-i/) | Python3 | [folder](Easy/2923-find-champion-i/) |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | Python | [folder](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) |
 | 3014 | [Minimum Number of Pushes to Type Word I](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/) | Python | [folder](Easy/3014-minimum-number-of-pushes-to-type-word-i/) |
 | 3069 | [Distribute Elements Into Two Arrays I](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | Python | [folder](Easy/3069-distribute-elements-into-two-arrays-i/) |
