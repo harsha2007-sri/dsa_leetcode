@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 101 | 102 |
+| Easy | 102 | 103 |
 | Medium | 56 | 56 |
 | Hard | 3 | 3 |
-| **Total** | **160** | **161** |
+| **Total** | **161** | **162** |
 
-160 problem(s), 160 solution file(s) in this repository.
+161 problem(s), 161 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -20,13 +20,13 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 126 |
-| Python3 | 34 |
+| Python3 | 35 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (101)</summary>
+<details><summary><b>Easy</b> (102)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -97,6 +97,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | Python | [folder](Easy/1051-height-checker/) |
 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | Python | [folder](Easy/1260-shift-2d-grid/) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Python | [folder](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/) |
+| 1436 | [Destination City](https://leetcode.com/problems/destination-city/) | Python3 | [folder](Easy/1436-destination-city/) |
 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Python | [folder](Easy/1464-maximum-product-of-two-elements-in-an-array/) |
 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Python | [folder](Easy/1470-shuffle-the-array/) |
 | 1475 | [Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) | Python | [folder](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) |
