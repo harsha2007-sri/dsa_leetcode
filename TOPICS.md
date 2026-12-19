@@ -370,6 +370,22 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
 - #1406 [Stone Game III](Hard/1406-stone-game-iii/) - Hard
 
+## Linked List (13)
+
+- #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
+- #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
+- #24 [Swap Nodes in Pairs](Medium/0024-swap-nodes-in-pairs/) - Medium
+- #83 [Remove Duplicates from Sorted List](Easy/0083-remove-duplicates-from-sorted-list/) - Easy
+- #92 [Reverse Linked List II](Medium/0092-reverse-linked-list-ii/) - Medium
+- #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
+- #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #206 [Reverse Linked List](Easy/0206-reverse-linked-list/) - Easy
+- #707 [Design Linked List](Medium/0707-design-linked-list/) - Medium
+- #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
+- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
+- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
+
 ## Simulation (13)
 
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
@@ -386,21 +402,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 
-## Linked List (12)
-
-- #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
-- #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
-- #83 [Remove Duplicates from Sorted List](Easy/0083-remove-duplicates-from-sorted-list/) - Easy
-- #92 [Reverse Linked List II](Medium/0092-reverse-linked-list-ii/) - Medium
-- #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
-- #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #206 [Reverse Linked List](Easy/0206-reverse-linked-list/) - Easy
-- #707 [Design Linked List](Medium/0707-design-linked-list/) - Medium
-- #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
-- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
-- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
-
 ## Breadth-First Search (11)
 
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
@@ -414,6 +415,19 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 - #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
+## Recursion (10)
+
+- #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
+- #24 [Swap Nodes in Pairs](Medium/0024-swap-nodes-in-pairs/) - Medium
+- #50 [Pow(x, n)](Medium/0050-powx-n/) - Medium
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #206 [Reverse Linked List](Easy/0206-reverse-linked-list/) - Easy
+- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
+- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
+- #326 [Power of Three](Easy/0326-power-of-three/) - Easy
+- #486 [Predict the Winner](Medium/0486-predict-the-winner/) - Medium
+- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 
 ## Bit Manipulation (9)
 
@@ -438,18 +452,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
 - #3014 [Minimum Number of Pushes to Type Word I](Easy/3014-minimum-number-of-pushes-to-type-word-i/) - Easy
 - #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
-
-## Recursion (9)
-
-- #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
-- #50 [Pow(x, n)](Medium/0050-powx-n/) - Medium
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #206 [Reverse Linked List](Easy/0206-reverse-linked-list/) - Easy
-- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
-- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
-- #326 [Power of Three](Easy/0326-power-of-three/) - Easy
-- #486 [Predict the Winner](Medium/0486-predict-the-winner/) - Medium
-- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 
 ## Game Theory (6)
 
