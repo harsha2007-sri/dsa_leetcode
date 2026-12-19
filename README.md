@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 102 | 103 |
-| Medium | 61 | 61 |
+| Medium | 62 | 62 |
 | Hard | 3 | 3 |
-| **Total** | **166** | **167** |
+| **Total** | **167** | **168** |
 
-166 problem(s), 166 solution file(s) in this repository.
+167 problem(s), 167 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-19).
 > 1 solved problem(s) are not in this repository yet.
 
@@ -20,7 +20,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 126 |
-| Python3 | 40 |
+| Python3 | 41 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -135,7 +135,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (61)</summary>
+<details><summary><b>Medium</b> (62)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -145,6 +145,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Python | [folder](Medium/0008-string-to-integer-atoi/) |
 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Python | [folder](Medium/0012-integer-to-roman/) |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Python3 | [folder](Medium/0019-remove-nth-node-from-end-of-list/) |
+| 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Python3 | [folder](Medium/0024-swap-nodes-in-pairs/) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Python | [folder](Medium/0033-search-in-rotated-sorted-array/) |
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Python | [folder](Medium/0034-find-first-and-last-position-of-element-in-sorted-array/) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Python | [folder](Medium/0036-valid-sudoku/) |
