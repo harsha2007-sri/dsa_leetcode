@@ -7,12 +7,12 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 102 | 103 |
-| Medium | 58 | 58 |
+| Medium | 59 | 59 |
 | Hard | 3 | 3 |
-| **Total** | **163** | **164** |
+| **Total** | **164** | **165** |
 
-163 problem(s), 163 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
+164 problem(s), 164 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-19).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
@@ -20,7 +20,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 | Language | Files |
 |----------|------:|
 | Python | 126 |
-| Python3 | 37 |
+| Python3 | 38 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -135,7 +135,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (58)</summary>
+<details><summary><b>Medium</b> (59)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -157,6 +157,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python | [folder](Medium/0075-sort-colors/) |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Python3 | [folder](Medium/0098-validate-binary-search-tree/) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Python | [folder](Medium/0102-binary-tree-level-order-traversal/) |
+| 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Python3 | [folder](Medium/0142-linked-list-cycle-ii/) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Python | [folder](Medium/0143-reorder-list/) |
 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Python3 | [folder](Medium/0150-evaluate-reverse-polish-notation/) |
 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Python | [folder](Medium/0162-find-peak-element/) |
