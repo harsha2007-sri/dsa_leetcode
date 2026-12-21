@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 102 | 104 |
-| Medium | 63 | 64 |
+| Medium | 64 | 65 |
 | Hard | 3 | 3 |
-| **Total** | **168** | **171** |
+| **Total** | **169** | **172** |
 
-168 problem(s), 168 solution file(s) in this repository.
+169 problem(s), 169 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 > 3 solved problem(s) are not in this repository yet.
 
@@ -20,7 +20,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 | Language | Files |
 |----------|------:|
 | Python | 126 |
-| Python3 | 42 |
+| Python3 | 43 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -135,7 +135,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (63)</summary>
+<details><summary><b>Medium</b> (64)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -170,6 +170,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Python | [folder](Medium/0198-house-robber/) |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Python3 | [folder](Medium/0207-course-schedule/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python3 | [folder](Medium/0209-minimum-size-subarray-sum/) |
+| 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Python3 | [folder](Medium/0210-course-schedule-ii/) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python3 | [folder](Medium/0215-kth-largest-element-in-an-array/) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python | [folder](Medium/0287-find-the-duplicate-number/) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Python3 | [folder](Medium/0347-top-k-frequent-elements/) |
