@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 102 | 104 |
-| Medium | 64 | 65 |
+| Medium | 65 | 66 |
 | Hard | 3 | 3 |
-| **Total** | **169** | **172** |
+| **Total** | **170** | **173** |
 
-169 problem(s), 169 solution file(s) in this repository.
+170 problem(s), 170 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 > 3 solved problem(s) are not in this repository yet.
 
@@ -20,7 +20,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 | Language | Files |
 |----------|------:|
 | Python | 126 |
-| Python3 | 43 |
+| Python3 | 44 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -135,7 +135,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (64)</summary>
+<details><summary><b>Medium</b> (65)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -181,6 +181,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python | [folder](Medium/0707-design-linked-list/) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Python | [folder](Medium/0739-daily-temperatures/) |
+| 802 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | Python3 | [folder](Medium/0802-find-eventual-safe-states/) |
 | 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Python3 | [folder](Medium/0841-keys-and-rooms/) |
 | 877 | [Stone Game](https://leetcode.com/problems/stone-game/) | Python | [folder](Medium/0877-stone-game/) |
 | 881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Python3 | [folder](Medium/0881-boats-to-save-people/) |
