@@ -6,21 +6,21 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 102 | 103 |
-| Medium | 62 | 62 |
+| Easy | 102 | 104 |
+| Medium | 63 | 64 |
 | Hard | 3 | 3 |
-| **Total** | **167** | **168** |
+| **Total** | **168** | **171** |
 
-167 problem(s), 167 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-19).
-> 1 solved problem(s) are not in this repository yet.
+168 problem(s), 168 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
+> 3 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
 | Python | 126 |
-| Python3 | 41 |
+| Python3 | 42 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -135,7 +135,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (62)</summary>
+<details><summary><b>Medium</b> (63)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -168,6 +168,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 179 | [Largest Number](https://leetcode.com/problems/largest-number/) | Python | [folder](Medium/0179-largest-number/) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python | [folder](Medium/0189-rotate-array/) |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Python | [folder](Medium/0198-house-robber/) |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Python3 | [folder](Medium/0207-course-schedule/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python3 | [folder](Medium/0209-minimum-size-subarray-sum/) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python3 | [folder](Medium/0215-kth-largest-element-in-an-array/) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python | [folder](Medium/0287-find-the-duplicate-number/) |
