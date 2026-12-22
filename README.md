@@ -19,8 +19,8 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python | 126 |
-| Python3 | 45 |
+| Python | 125 |
+| Python3 | 46 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
@@ -156,7 +156,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Python3 | [folder](Medium/0053-maximum-subarray/) |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Python | [folder](Medium/0057-insert-interval/) |
 | 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Python | [folder](Medium/0072-edit-distance/) |
-| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python | [folder](Medium/0075-sort-colors/) |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python3 | [folder](Medium/0075-sort-colors/) |
 | 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Python3 | [folder](Medium/0092-reverse-linked-list-ii/) |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Python3 | [folder](Medium/0098-validate-binary-search-tree/) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Python | [folder](Medium/0102-binary-tree-level-order-traversal/) |
