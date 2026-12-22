@@ -1,18 +1,15 @@
-class Solution(object):
-    def sortColors(self, nums):
+class Solution:
+    def sortColors(self, nums: list[int]) -> None:
         """
-        :type nums: List[int]
-        :rtype: None Do not return anything, modify nums in-place instead.
+        Do not return anything, modify nums in-place instead.
         """
-        b=[0]*(3)
-        r=[]
+        b=[0]*3
+        l=[]
         for i in nums:
             b[i]+=1
         j=0
-        for i in range(len(b)):
+        for i in range(0,len(b)):
             while b[i]!=0:
                 nums[j]=i
-                b[i]-=1
                 j+=1
-        return nums
-            
+                b[i]-=1
