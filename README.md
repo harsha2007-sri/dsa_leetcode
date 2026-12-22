@@ -6,13 +6,13 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 102 | 104 |
+| Easy | 103 | 105 |
 | Medium | 65 | 66 |
 | Hard | 3 | 3 |
-| **Total** | **170** | **173** |
+| **Total** | **171** | **174** |
 
-170 problem(s), 170 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
+171 problem(s), 171 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-22).
 > 3 solved problem(s) are not in this repository yet.
 
 ## Languages
@@ -20,13 +20,13 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 | Language | Files |
 |----------|------:|
 | Python | 126 |
-| Python3 | 44 |
+| Python3 | 45 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (102)</summary>
+<details><summary><b>Easy</b> (103)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -124,6 +124,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3345 | [Smallest Divisible Digit Product I](https://leetcode.com/problems/smallest-divisible-digit-product-i/) | Python | [folder](Easy/3345-smallest-divisible-digit-product-i/) |
 | 3471 | [Find the Largest Almost Missing Integer](https://leetcode.com/problems/find-the-largest-almost-missing-integer/) | Python | [folder](Easy/3471-find-the-largest-almost-missing-integer/) |
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/) | Python | [folder](Easy/3536-maximum-product-of-two-digits/) |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Python3 | [folder](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) |
 | 3622 | [Check Divisibility by Digit Sum and Product](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/) | Python | [folder](Easy/3622-check-divisibility-by-digit-sum-and-product/) |
 | 3658 | [GCD of Odd and Even Sums](https://leetcode.com/problems/gcd-of-odd-and-even-sums/) | Python | [folder](Easy/3658-gcd-of-odd-and-even-sums/) |
 | 3718 | [Smallest Missing Multiple of K](https://leetcode.com/problems/smallest-missing-multiple-of-k/) | Python | [folder](Easy/3718-smallest-missing-multiple-of-k/) |
