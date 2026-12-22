@@ -77,7 +77,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 
-## String (46)
+## String (47)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -122,6 +122,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 - #3499 [Maximize Active Section with Trade I](Medium/3499-maximize-active-section-with-trade-i/) - Medium
 - #3517 [Smallest Palindromic Rearrangement I](Medium/3517-smallest-palindromic-rearrangement-i/) - Medium
+- #3545 [Minimum Deletions for At Most K Distinct Characters](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) - Easy
 - #3756 [Concatenate Non-Zero Digits and Multiply by Sum II](Medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) - Medium
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
@@ -170,7 +171,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3754 [Concatenate Non-Zero Digits and Multiply by Sum I](Easy/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) - Easy
 - #3756 [Concatenate Non-Zero Digits and Multiply by Sum II](Medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) - Medium
 
-## Hash Table (27)
+## Hash Table (28)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -197,10 +198,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3312 [Sorted GCD Pair Queries](Hard/3312-sorted-gcd-pair-queries/) - Hard
 - #3471 [Find the Largest Almost Missing Integer](Easy/3471-find-the-largest-almost-missing-integer/) - Easy
 - #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
+- #3545 [Minimum Deletions for At Most K Distinct Characters](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) - Easy
 - #3718 [Smallest Missing Multiple of K](Easy/3718-smallest-missing-multiple-of-k/) - Easy
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 
-## Sorting (23)
+## Sorting (24)
 
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
@@ -224,6 +226,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
 - #3517 [Smallest Palindromic Rearrangement I](Medium/3517-smallest-palindromic-rearrangement-i/) - Medium
 - #3536 [Maximum Product of Two Digits](Easy/3536-maximum-product-of-two-digits/) - Easy
+- #3545 [Minimum Deletions for At Most K Distinct Characters](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) - Easy
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 
 ## Two Pointers (23)
@@ -422,6 +425,19 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 
+## Greedy (10)
+
+- #179 [Largest Number](Medium/0179-largest-number/) - Medium
+- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+- #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
+- #1081 [Smallest Subsequence of Distinct Characters](Medium/1081-smallest-subsequence-of-distinct-characters/) - Medium
+- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
+- #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
+- #3014 [Minimum Number of Pushes to Type Word I](Easy/3014-minimum-number-of-pushes-to-type-word-i/) - Easy
+- #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
+- #3545 [Minimum Deletions for At Most K Distinct Characters](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) - Easy
+
 ## Recursion (10)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
@@ -459,18 +475,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 - #3532 [Path Existence Queries in a Graph I](Medium/3532-path-existence-queries-in-a-graph-i/) - Medium
 
-## Greedy (9)
-
-- #179 [Largest Number](Medium/0179-largest-number/) - Medium
-- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
-- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
-- #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
-- #1081 [Smallest Subsequence of Distinct Characters](Medium/1081-smallest-subsequence-of-distinct-characters/) - Medium
-- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
-- #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
-- #3014 [Minimum Number of Pushes to Type Word I](Easy/3014-minimum-number-of-pushes-to-type-word-i/) - Easy
-- #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
-
 ## Game Theory (6)
 
 - #292 [Nim Game](Easy/0292-nim-game/) - Easy
@@ -497,6 +501,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #643 [Maximum Average Subarray I](Easy/0643-maximum-average-subarray-i/) - Easy
 - #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
 - #3090 [Maximum Length Substring With Two Occurrences](Easy/3090-maximum-length-substring-with-two-occurrences/) - Easy
+
+## Counting (5)
+
+- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
+- #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
+- #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
+- #3312 [Sorted GCD Pair Queries](Hard/3312-sorted-gcd-pair-queries/) - Hard
+- #3545 [Minimum Deletions for At Most K Distinct Characters](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) - Easy
 
 ## Heap (Priority Queue) (5)
 
@@ -527,13 +539,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
 - #1021 [Remove Outermost Parentheses](Easy/1021-remove-outermost-parentheses/) - Easy
 - #1614 [Maximum Nesting Depth of the Parentheses](Easy/1614-maximum-nesting-depth-of-the-parentheses/) - Easy
-
-## Counting (4)
-
-- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
-- #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
-- #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
-- #3312 [Sorted GCD Pair Queries](Hard/3312-sorted-gcd-pair-queries/) - Hard
 
 ## Monotonic Stack (4)
 
