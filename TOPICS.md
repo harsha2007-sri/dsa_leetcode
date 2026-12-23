@@ -425,6 +425,19 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 
+## Bit Manipulation (10)
+
+- #136 [Single Number](Easy/0136-single-number/) - Easy
+- #190 [Reverse Bits](Easy/0190-reverse-bits/) - Easy
+- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
+- #268 [Missing Number](Easy/0268-missing-number/) - Easy
+- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
+- #405 [Convert a Number to Hexadecimal](Easy/0405-convert-a-number-to-hexadecimal/) - Easy
+- #1342 [Number of Steps to Reduce a Number to Zero](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/) - Easy
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
+- #3513 [Number of Unique XOR Triplets I](Medium/3513-number-of-unique-xor-triplets-i/) - Medium
+- #3702 [Longest Subsequence With Non-Zero Bitwise XOR](Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/) - Medium
+
 ## Greedy (10)
 
 - #179 [Largest Number](Medium/0179-largest-number/) - Medium
@@ -450,18 +463,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #326 [Power of Three](Easy/0326-power-of-three/) - Easy
 - #486 [Predict the Winner](Medium/0486-predict-the-winner/) - Medium
 - #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
-
-## Bit Manipulation (9)
-
-- #136 [Single Number](Easy/0136-single-number/) - Easy
-- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
-- #268 [Missing Number](Easy/0268-missing-number/) - Easy
-- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
-- #405 [Convert a Number to Hexadecimal](Easy/0405-convert-a-number-to-hexadecimal/) - Easy
-- #1342 [Number of Steps to Reduce a Number to Zero](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/) - Easy
-- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
-- #3513 [Number of Unique XOR Triplets I](Medium/3513-number-of-unique-xor-triplets-i/) - Medium
-- #3702 [Longest Subsequence With Non-Zero Bitwise XOR](Medium/3702-longest-subsequence-with-non-zero-bitwise-xor/) - Medium
 
 ## Graph Theory (9)
 
@@ -540,6 +541,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1021 [Remove Outermost Parentheses](Easy/1021-remove-outermost-parentheses/) - Easy
 - #1614 [Maximum Nesting Depth of the Parentheses](Easy/1614-maximum-nesting-depth-of-the-parentheses/) - Easy
 
+## Divide and Conquer (4)
+
+- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
+- #190 [Reverse Bits](Easy/0190-reverse-bits/) - Easy
+- #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
+- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
+
 ## Monotonic Stack (4)
 
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
@@ -567,12 +575,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #877 [Stone Game](Medium/0877-stone-game/) - Medium
 - #1406 [Stone Game III](Hard/1406-stone-game-iii/) - Hard
 - #2029 [Stone Game IX](Medium/2029-stone-game-ix/) - Medium
-
-## Divide and Conquer (3)
-
-- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
-- #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
-- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 
 ## Enumeration (3)
 
