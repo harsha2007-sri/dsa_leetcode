@@ -6,13 +6,13 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 103 | 105 |
+| Easy | 104 | 106 |
 | Medium | 65 | 66 |
 | Hard | 3 | 3 |
-| **Total** | **171** | **174** |
+| **Total** | **172** | **175** |
 
-171 problem(s), 171 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-22).
+172 problem(s), 172 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-23).
 > 3 solved problem(s) are not in this repository yet.
 
 ## Languages
@@ -20,13 +20,13 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 | Language | Files |
 |----------|------:|
 | Python | 125 |
-| Python3 | 46 |
+| Python3 | 47 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (103)</summary>
+<details><summary><b>Easy</b> (104)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -55,6 +55,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Python | [folder](Easy/0141-linked-list-cycle/) |
 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Python | [folder](Easy/0144-binary-tree-preorder-traversal/) |
 | 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Python | [folder](Easy/0145-binary-tree-postorder-traversal/) |
+| 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Python3 | [folder](Easy/0190-reverse-bits/) |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Python | [folder](Easy/0206-reverse-linked-list/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Python | [folder](Easy/0217-contains-duplicate/) |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Python | [folder](Easy/0231-power-of-two/) |
